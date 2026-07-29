@@ -1,0 +1,8 @@
+age = int(input("Enter Age: "))
+
+if age >= 58:
+    print("Status: Eligible for Retirement Scheme")
+elif age >= 18:
+    print("Status: Eligible for Provident Fund Enrollment")
+else:
+    print("Status: Not Eligible for either scheme")
